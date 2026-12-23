@@ -29,14 +29,4 @@ Automatiza un navegador Chromium en modo headless o visible, espera a que los el
 
 - `main.py`: punto de entrada, argumentos CLI (`argparse`) y configuración de logs.
 - `src/scraper.py`: automatización con Playwright, manejo de paginación y capturas automáticas ante errores.
-- `src/exporter.py`: generación de reportes en Excel (`pandas` + `openpyxl`) y exportación a JSON.
-
-## Configuración y uso
-
-1. Clona el repositorio y crea el entorno virtual:
-
-   ```bash
-   git clone git@github.com:LigkoTS/Dynamic-JS-Scraper.git
-   cd Dynamic-JS-Scraper
-   python -m venv venv
-   ```
+- `src/exporter.py`: generación de reportes en Excel (`pandas` + `openpyxl`) y exportación a JSON
